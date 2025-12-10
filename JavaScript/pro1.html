@@ -1,0 +1,35 @@
+<html>
+    <body onload="msg()">
+        <input type="text" id="t1"/><br><br>
+        <input type="text" id="t2"/><br><br>
+        <input type="text" id="t3"/><br><br>
+        <button onclick="add(1)">ADD</button>
+        <button onclick="add(2)">Multiply</button>
+        <script>
+            function msg()
+            {
+                alert("This is my first JS code");
+            }
+            function add(ch)
+            {
+                var x=parseInt(document.getElementById("t1").value);
+                var y=parseInt(document.getElementById("t2").value);
+                
+                switch(ch):
+
+                case 1:
+                    document.getElementById("t3").value=(x+y);
+                    document.getElementById("t1").value="";
+                    document.getElementById("t2").value="";
+
+                case 2:
+                     document.getElementById("t3").value=(x+y);
+                document.getElementById("t1").value="";
+                document.getElementById("t2").value="";
+
+               
+
+            }
+        </script>
+    </body>
+</html>

@@ -1,0 +1,18 @@
+1. Diff. between Programme and Script 
+2. What is Client side script and Server side script?
+3. What is Scripting?
+
+
+Script and Programme :-
+Programe first compile and then run but script run directly
+
+Client side script:- Interpreted by Browser
+Assignment:- Different interpreters for different browser
+
+What is tag?
+Block of code which are created for the ease of frontend developer.
+
+What to show means HTML & How to show is CSS
+
+What is the Difference between get, post, put and delete?
+

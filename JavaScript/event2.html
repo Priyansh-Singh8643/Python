@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events</title>
+    <script>
+        function zoomIn(){
+            var ref=document.getElementsByTagName("img");
+            ref[0].height+=50;
+            ref[0].width+=50;
+        }
+        function zoomOut(){
+            var ref=document.getElementsByTagName("img");
+            ref[0].height-=50;
+            ref[0].width-=50;
+        }
+    </script>
+</head>
+<body>
+    <button onclick="zoomIn()"> Zoom In</button>
+    <button onclick="zoomOut()">Zoom Out</button>
+    <br><br>
+    <img src="Daly College.jpeg" height="100px" width="100px">
+</body>
+</html>

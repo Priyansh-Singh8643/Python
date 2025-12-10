@@ -1,0 +1,9 @@
+matplotlib.pyplot.plot()
+
+import matplotlib.pyplot as plt
+
+-> plt.plot()
+-> plt.bar()
+-> plt.pie()
+-> plt.hist()
+-> plt.scatter()

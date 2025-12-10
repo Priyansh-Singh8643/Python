@@ -1,0 +1,42 @@
+JavaScript is a event based Script
+Java script only have three primitive datatypes
+    1. Number
+    2.String
+    3.Boolean
+
+And two user defined datatypes
+    1.Array
+    2.Object
+
+We can place the script tag in the head or body both but the correct place is at the end of the body.
+First the body executed then javascript execute.
+
+Onload event :- Default event
+by default it executes the javascript on the browser
+
+reverse the number without loop
+n=123
+d1=123/100=1
+d2=(123%100)/10=2
+d3=123%10=3
+
+reverse=3*100+2*10+1*1
+
+**Function**
+It is a block of code which performs a specific task.
+Function are classified in four times:-
+                                        1. No Arguments No Return value
+                                        2. No Arguments With Return value
+                                        3. With Arguments No Return value
+                                        4. With Arguments With Return Value
+
+Event Programming:
+
+**DOM**:
+        ->It stands for Document Object Model
+        ->It is collection of html entities which can be access in js by using DOM Manipulations.
+        ->Document is globle object of DOM.
+        -> HTML---> Object(on Browser)
+
+default event:Onload
+click based event:

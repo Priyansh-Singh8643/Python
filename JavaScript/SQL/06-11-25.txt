@@ -1,0 +1,61 @@
+SQL:- Structured Query Language
+
+Difference between DBMS and RDMS
+
+RDMS:-Relational Database Management System where we have different tables having relation between them through primary and foreign key.
+
+Diff. btw Primary  and Unique key
+Primary Key -> Can never be null value & Doen't contain duplicates
+Unique -> Can have null values & Doesn't contain duplicates.
+
+auto_increment:- Increase the value automatically.
+
+It is must to maintain status 
+
+1.Create
+2.Update
+3.Select
+
+select * from student;
+
+select * sname.mob from student;
+
+select sname.mob,branch,email from student where status=0;
+
+select sname, mob, branch, fmob from student where feesamount<=20000 and branch='CS' and sem='3rd' and subdate>='01-06-2025' and subdate<='31-10-2025' and status=0;
+
+select sname,mob,branch from student where sadd='Indore' branch='CS' and status=0;
+
+Order By :- by default ascending asc
+            for descending we use desc
+Distinct:- Shows list of distinct data in the column.
+
+Aggregate functions in sql:-
+                            1.  AVG
+                            2.  SUM
+                            3.  MAX
+                            4.  MIN
+                            5.  COUNT
+
+Normalization:- (Entities==Same number of tables) divides table 
+
+
+Denormalization:- combines table
+                    |-->More disk space
+                    |-->data duplicacy
+                    |-->takes high time fro data retrieval
+
+Joins:- when we have to fetch data from two or more than two tables we use join.
+        1. Inner Join
+        2. Left(Outer) Join
+        3. Right(Outer) Join
+        4. Full(Outer) Join
+ Task :- make table customer and product
+        
+        customer                        product
+
+        cid                             oid
+        cname                           cid
+
+
+        select orders.orderID, Customers.CustomerName from Orders INNER JOIN Customers on Orders.CustomerID=Customers.CustomerID;

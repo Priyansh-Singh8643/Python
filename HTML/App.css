@@ -1,0 +1,42 @@
+#container
+{
+    height:660px;
+    background-color: rgb(230, 24, 144);
+}
+#header
+{
+    height:20%;
+    background:royalblue;
+    text-align:center;
+}
+#nav
+{
+    height:10%;
+    background:brown;
+    text-align:center;
+}
+#content
+{
+    height:55%;
+    background:blue;
+}
+#main
+{
+    float:right;
+    width:50%;
+    height:100%;
+    background:yellow;
+}
+#sidebar
+{
+    float:right;
+    width:50%;
+    height:100%;
+    background:yellowgreen;
+}
+#footer
+{
+    height:25%;
+    background:green;
+    text-align:center;
+}

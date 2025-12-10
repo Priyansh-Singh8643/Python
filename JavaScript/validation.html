@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Validation</title>
+    <script>
+        function validate(){
+            var name,err1;
+            name=document.getElementById("name").value;
+            err1=document.document.getElementById("err1");
+
+            if(name=="")
+            {
+                err1.innerHTML="Name is required";
+                err1.style.color="red";
+                flag=false;
+            }
+            else{
+                err1.
+            }
+        }
+    </script>
+</head>
+<body>
+    <form>
+        <label>Name</label>
+        <input type="text" id="name" onkeyup="onlyChar()" />
+        <span id="err1"></span>
+        <button onclick="validate()">Register</button>
+    </form>
+</body>
+</html>

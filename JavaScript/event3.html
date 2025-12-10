@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events</title>
+    <style>
+        #container{
+            height: 600px;
+            width: 800px;
+            background-color: aqua;
+        }
+        
+        #part1{
+            height: 300px;
+            width: 100%;
+            background-color: orange;
+        }
+        #part2{
+            height: 200px;
+            width: 100%;
+            background-color: white;
+        }
+        
+    </style>
+
+    <script>
+        function changeImage(s){
+            var ref=document.getElementById("myimg");
+            ref.src=s;
+        }
+    </script>
+</head>
+<body>
+    <!--Mouse Based Event-->
+    <div id="container">
+        
+        <div id="part1">
+            <img id="myimg" src="Daly College.jpeg" height="100%" width="100%">
+        </div>
+        <div id="part2">
+            <img onmouseenter="changeImage(this.src)" src="WhatsApp Image 2025-08-30 at 18.52.06_707bf006.jpg" height="100%" width="25%">
+            <img onmouseenter="changeImage(this.src)" src="Cropped IMG-20250831-WA0008.jpg" height="100%" width="22%">
+            <img onmouseenter="changeImage(this.src)" src="Cropped IMG-20250831-WA0022.jpg" height="100%" width="25%">
+            <img onmouseenter="changeImage(this.src)" src="WhatsApp Image 2025-08-30 at 18.52.05_687c02e1.jpg" height="100%" width="25%">
+        </div>
+        
+
+    </div>
+</body>
+</html>

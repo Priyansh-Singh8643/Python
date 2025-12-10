@@ -1,0 +1,36 @@
+<html>
+    <head>
+        <title>TODO supply a title</title>
+        
+    </head>
+    <body>
+        <h2>User Registration</h2>
+        <form name="form1"  action="#">
+        <pre>
+        
+        <input type="text" name="mail" placeholder="Enter Mail ID" required>
+        <input type="submit" value="Register" onclick="validate_email(document.form1.mail)" >
+        </pre>       
+    </form>
+        
+        <script>
+            function validate_email(inputtext){
+
+                var mailfrmt= [\w-\.]+@([\w-]+\.)+[\w-]{2,4}$;
+
+                if(inputtext.value.match(mailfrmt)){
+                    document.form1.mail.focus();
+                    return true;
+                }
+                else{
+                    alert("You have entered an invalid email address");
+                    document.form1.mail.focus();
+                    return false;
+                }
+
+            }
+            
+        </script>
+        
+    </body>
+</html>

@@ -1,0 +1,30 @@
+<!--Write a program to find the grades of student percentage-->
+
+<script>
+    var h=60,e=65,m=50,p=55,c=66;
+    var total=h+e+m+p+c;
+    var pr=(h+e+m+p+c)/5;
+
+    document.write("total"+total+"<br>");
+    document.write("pr="+pr+"<br>");
+
+    if(pr>=90){
+        document.write("A+");
+    }else if(pr>=80 && pr<=100){
+        document.write("A"+"<br>");
+    }else if(pr>=70 && pr<80){
+        document.write("B+"+"<br>");
+    }else if(pr>=60 && pr<70){
+        document.write("B"+"<br>");
+    }else if(pr>=50 && pr<60){
+        document.write("C+"+"<br>");
+    }else if(pr>=45 && pr<50){
+        document.write("C"+"<br>");
+    }else if(pr<45){
+        document.write("D"+"<br>");
+    }
+
+    document.write(pr);
+
+    
+</script>

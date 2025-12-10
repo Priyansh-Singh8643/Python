@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events</title>
+</head>
+<body>
+    <!--Click Based Event-->
+    <button onclick="f1()">Show Button</button>
+    <button ondblclick="f1()">Show Button2</button>
+    <h1 id="myh1"></h1>
+
+    <script>
+        function f1(){
+        //    var ref = document.getElementById("myh1");
+        //     alert(ref);
+        //     var ref2 = document.getElementsByTagName("h1");
+        //     alert(ref2);
+
+        var ref=document.getElementById("myh1");
+        ref.innerHTML=Date();
+        }
+    </script>
+</body>
+</html>

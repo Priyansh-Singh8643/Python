@@ -1,0 +1,16 @@
+Django Project vs Django Application 
+
+A Django project is a collection of applications and configurations which forms a full web application Ex:- Bank Project
+
+A Django application is responsible to a particular task in our entire web application Ex:- loan app., registration app., insurance app.
+
+Django application are reusable 
+Django admin--command line
+
+
+--> mkdir djangoprojects
+--> cd djangoprojects
+--> django-admin startproject firstproject
+
+
+-->python manage.py startapp firstapp
